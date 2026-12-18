@@ -59,15 +59,15 @@ Selected write-ups: <a href="/files/9_21_Huber_robust_covariance_estimation_cvx.
   Amin Benalla, Katya Scheinberg, **Jialin Yu** *(authors listed alphabetically).*  
   *NeurIPS 2026 Workshop: Dynamics at the Frontiers of Optimization, Sampling, and Games.*
 
+- [Tight Mistake–Abstention Tradeoffs for Sequential Prediction under Adversarial Injections](https://openreview.net/pdf?id=UhhpilrXLJ)  
+  Moïse Blanchard, Ezra Edelman, Surbhi Goel, Shyam Narayanan, **Jialin Yu** *(authors listed alphabetically).*  
+  *Accepted to the International Conference on Learning Representations (ICLR 2027).*
+
 ### Preprints
 
 - [Exponential memory/query-complexity tradeoffs in high-accuracy feasibility problems](https://github.com/sigact-stoc/stoc2027/releases/download/papers-2/1464.pdf)  
   **Jialin Yu**, Moïse Blanchard.  
   *Manuscript submitted to STOC 2027.*
-
-- [Tight Mistake–Abstention Tradeoffs for Sequential Prediction under Adversarial Injections](https://openreview.net/pdf?id=UhhpilrXLJ)  
-  Moïse Blanchard, Ezra Edelman, Surbhi Goel, Shyam Narayanan, **Jialin Yu** *(authors listed alphabetically).*  
-  *Manuscript submitted to ICLR 2027.*
 
 
 <h2 id="talks"> Talks</h2>
